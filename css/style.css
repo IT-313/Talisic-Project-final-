@@ -258,6 +258,34 @@ footer {
         gap: 15px;
         padding: 15px;
     }
+    .hero {
+    background: #3b1212;
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+    }
+    .bg-dark {
+    --bs-bg-opacity: 1;
+    background-color: rgb(129 154 180) !important;
+    }
+    footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #521b1b;
+    color: white;
+}
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #4d1515;
+}
 
     nav {
         flex-wrap: wrap;
